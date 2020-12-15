@@ -1,4 +1,4 @@
-# Employ Management System - Frontend Wiki
+# Employee Management System - Frontend Wiki
 
 Wiki of the Frontend part in the Employ Managemenet System.
 
